@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Times Labor - Perfil</title>
+    <link rel="stylesheet" href="/css/userpage.css">
+    <link rel="stylesheet" href="/css/userpage-extra.css">
+</head>
+<body>
+    <header class="top-bar">
+        <div class="top-container">
+            <div class="brand">
+                <div class="logo-mark" aria-hidden="true"></div>
+                <div class="logo-text">Times Labor</div>
+            </div>
+            <nav class="nav-links">
+                <a href="/">Cerrar sesión</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="profile-wrap">
+            <div class="profile-card">
+                <div class="profile-head">
+                    <div class="avatar" id="avatar">U</div>
+                    <div class="user-info">
+                        <h2 id="user-name">Usuario</h2>
+                        <p id="user-email" class="muted">email@ejemplo.com</p>
+                        <p id="user-grade" class="muted small">Grado: —</p>
+                    </div>
+                </div>
+
+                <div class="profile-stats">
+                    <div class="stat">
+                        <div class="stat-value" id="user-hours">0</div>
+                        <div class="stat-label">Horas totales</div>
+                    </div>
+                    <div class="stat">
+                        <div class="stat-value" id="user-activities">—</div>
+                        <div class="stat-label">Actividades</div>
+                    </div>
+                </div>
+
+                <div class="profile-actions">
+                    <a id="ver-horas-btn" class="btn btn-primary" href="#">Ver mis horas</a>
+                    <button id="btn-editar" class="btn btn-ghost">Editar perfil</button>
+                </div>
+
+                <div class="profile-table-wrap">
+                    <table id="user-table" class="info-table">
+                        <thead>
+                            <tr><th>Campo</th><th>Información</th><tr>Grado</tr><tr>Horas</tr></tr>
+                        </thead>
+                        <tbody>
+                        
+                        </tbody>
+                    </table>
+                    <p id="user-message" class="muted small"></p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="/js/userpage.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contáctanos - Times Labor</title>
+  <link rel="stylesheet" href="/css/contactanos.css">
+</head>
+<body>
+    <header class="top-bar">
+        <div class="top-container">
+            <div class="logo">Times Labor</div>
+            <nav class="nav-links">
+                <a href="/">Inicio</a>
+                <a href="/sobrenosotros">Sobre nosotros</a>
+            </nav>
+        </div>
+    </header>
+        <div class="area">
+        <ul class="circles">
+            <li></li><li></li><li></li><li></li><li></li>
+            <li></li><li></li><li></li><li></li><li></li>
+        </ul>
+    </div>
+
+    <main class="container context">
+    <section class="contact-section">
+      <h1>Contáctanos</h1>
+      <p>¿Tienes dudas o sugerencias? Envíanos un mensaje y te responderemos pronto.</p>
+
+      <form id="contact-form" action="/api/contact" method="post">
+        <div class="table-wrap">
+          <table class="contact-table" role="presentation" aria-labelledby="contact-form">
+            <tbody>
+              <tr>
+                <td><label for="nombre">Nombre</label></td>
+                <td><input id="nombre" name="nombre" type="text" placeholder="Tu nombre" required></td>
+              </tr>
+
+              <tr>
+                <td><label for="email">Email</label></td>
+                <td><input id="email" name="email" type="email" placeholder="tu@correo.com" required></td>
+              </tr>
+
+              <tr>
+                <td><label for="asunto">Asunto</label></td>
+                <td><input id="asunto" name="asunto" type="text" placeholder="Asunto" required></td>
+              </tr>
+
+              <tr>
+                <td><label for="mensaje">Mensaje</label></td>
+                <td><textarea id="mensaje" name="mensaje" rows="6" placeholder="Escribe tu mensaje..." required></textarea></td>
+              </tr>
+
+              <tr>
+                <td colspan="2" class="actions-cell">
+                  <button type="submit" class="btn-submit">Enviar mensaje</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <script src="/js/contactanos.js" defer></script>
+</body>
+</html>

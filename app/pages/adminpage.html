@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Times Labor - Administración</title>
+  <link rel="stylesheet" href="/css/adminpage.css">
+  <script src="/js/adminpage.js" defer></script>
+</head>
+<body>
+  <header class="top-bar">
+    <div class="top-container">
+      <div class="brand">
+        <div class="logo-mark" aria-hidden="true"></div>
+        <div class="logo-text">Times Labor</div>
+      </div>
+
+      <div class="controls">
+        <input id="busqueda-usuario" class="search" placeholder="Buscar usuario por nombre o correo..." />
+        <a href="/mensajes" class="btn btn-ghost">Mensajes</a>
+        <a href="/register" class="btn btn-ghost">Crear usuario</a>
+        <a href="/" class="btn btn-ghost">Cerrar sesión</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="header-container">
+      <div class="header-text">
+        <h1>Usuarios registrados</h1>
+        <p>Gestiona cuentas, revisa horas y administra permisos con rapidez.</p>
+      </div>
+      
+      <div class="import-container">
+        <form id="import-form" action="/api/importUsers" method="post" enctype="multipart/form-data">
+          <input type="file" name="file" accept=".xlsx,.xls" required>
+          <button type="submit">Importar usuarios</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <main class="container">
+    <section id="users-list" class="users-grid" aria-live="polite">
+s
+    </section>
+  </main>
+  <script>
+    // opcional: usar fetch/AJAX para mostrar resultado sin recargar
+    document.getElementById('import-form').addEventListener('submit', async function(e){
+      e.preventDefault();
+      const f = new FormData(this);
+      const res = await fetch(this.action, { method: 'POST', body: f });
+      const data = await res.json();
+      alert(JSON.stringify(data));
+    });
+  </script>
+</body>
+</html>

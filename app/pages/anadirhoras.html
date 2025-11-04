@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Times Labor - Añadir horas</title>
+    <link rel="stylesheet" href="/css/anadirhoras.css">
+    <script src="/js/anadirhoras.js"></script>
+</head>
+<body>
+  <header class="top-bar">
+    <div class="top-container">
+      <div class="brand">
+        <div class="logo-mark" aria-hidden="true"></div>
+        <div class="logo-text">Times Labor</div>
+      </div>
+
+      <div class="controls">
+        <a href="/adminpage" class="btn btn-ghost">Volver</a>
+        <a href="/" class="btn btn-ghost">Cerrar sesión</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="header-container">
+      <div class="header-text">
+        <h1>Añadir horas.</h1>
+        <p>Registra las horas realizadas.</p>
+      </div>
+      
+    <main class="container">
+            <form id="anadir-horas-form" class="horas-form">
+                <div class="form-group">
+                    <label for="directivo">Directivo</label>
+                    <select name="directivo" id="directivo" required>
+                        <option value="">Selecciona un directivo</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="actividad">Actividad realizada</label>
+                    <textarea name="actividad" id="actividad" placeholder="Describe la actividad" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="cantidad-horas">Cantidad de horas</label>
+                    <div style="display: flex; align-items: center;">
+                        <button type="button" id="restar-horas" class="btn-guardar" style="width:40px; margin-right:8px;">-</button>
+                        <input type="number" id="cantidad-horas" name="cantidad-horas" value="1" min="1" required style="width:60px; text-align:center;">
+                        <button type="button" id="sumar-horas" class="btn-guardar" style="width:40px; margin-left:8px;">+</button>
+                    </div>
+                </div>
+                <button type="submit" class="btn-guardar">Guardar</button>
+            </form>
+        </section>
+    </main>
+    <script>
+    // Mantener el email en el enlace "Volver"
+    const emailUsuario = new URLSearchParams(window.location.search).get('email');
+    document.getElementById('volver-horas-link').href = '/horas?email=' + encodeURIComponent(emailUsuario);
+
+    // Funcionalidad sumar/restar horas
+    document.getElementById('sumar-horas').onclick = function() {
+        const input = document.getElementById('cantidad-horas');
+        input.value = parseInt(input.value) + 1;
+    };
+    document.getElementById('restar-horas').onclick = function() {
+        const input = document.getElementById('cantidad-horas');
+        if (parseInt(input.value) > 1) input.value = parseInt(input.value) - 1;
+    };
+    </script>
+</body>
+</html>

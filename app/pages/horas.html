@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Times Labor - Horas</title>
+    <link rel="stylesheet" href="/css/horas.css">
+    <script src="/js/horas.js"></script>
+</head>
+<body>
+  <header class="top-bar">
+    <div class="top-container">
+      <div class="brand">
+        <div class="logo-mark" aria-hidden="true"></div>
+        <div class="logo-text">Times Labor</div>
+      </div>
+
+      <div class="controls">
+        <a href="/" class="btn btn-ghost">Cerrar sesión</a>
+      </div>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="header-container">
+      <div class="header-text">
+        <h1>Horas</h1>
+        <p>Horas de labor social registradas.</p>
+      </div>
+      
+    <main class="container">
+            <table id="tabla-horas">
+                <thead>
+                    <tr>
+                        <th>Directivo</th>
+                        <th>Actividad</th>
+                        <th>Horas</th>
+                        <th>Fecha</th>
+                    </tr>
+                </thead>
+                <tbody>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <script>
+    // Mantener el email en el enlace "Añadir horas"
+    const emailUsuario = new URLSearchParams(window.location.search).get('email');
+    document.getElementById('anadir-horas-link').href = '/anadirhoras?email=' + encodeURIComponent(emailUsuario);
+    </script>
+</body>
+</html>

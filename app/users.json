@@ -1,0 +1,175 @@
+[
+  {
+    "user": "admin",
+    "email": "admin@gmail.com",
+    "password": "adminpass",
+    "role": "admin",
+    "grado": "Administrador",
+    "horas": 80
+  },
+  {
+    "user": "Juan Camilo Bermudez Vidal",
+    "email": "camilo@gmail.com",
+    "password": "camilopass",
+    "role": "user",
+    "grado": "Once 2"
+  },
+  {
+    "user": "Carlos Bonilla Mazuera",
+    "email": "carlos@gmail.com",
+    "password": "carlospass",
+    "role": "user",
+    "grado": "Once 2"
+  },
+  {
+    "user": "Freddy Rosero",
+    "email": "frewiros@gmail.com",
+    "password": "freddypass",
+    "role": "admin",
+    "grado": "Décimo 1"
+  },
+  {
+    "user": "Luis Alfredo Vargas Burbano",
+    "email": "luis@gmail.com",
+    "password": "luispass",
+    "role": "user",
+    "grado": "Once 1"
+  },
+  {
+    "user": "Isabela Gonzalez Osorio",
+    "email": "isa@gmail.com",
+    "password": "isapass",
+    "role": "user",
+    "grado": "Once 1"
+  },
+  {
+    "user": "Valeria Torres",
+    "email": "valeria@gmail.com",
+    "password": "valeriapass",
+    "role": "admin",
+    "grado": "Décimo 1"
+  },
+  {
+    "user": "Camilo Tovar",
+    "email": "tovar@gmail.com",
+    "password": "tovarpass",
+    "role": "user",
+    "grado": "Décimo 1"
+  },
+  {
+    "user": "Santiago Cubillos",
+    "email": "santiago@gmail.com",
+    "password": "santiagopass",
+    "role": "user",
+    "grado": "Décimo 2"
+  },
+  {
+    "user": "Juan Garces",
+    "email": "juan@gmail.com",
+    "password": "juanpass",
+    "grado": "Once 2",
+    "role": "usuario"
+  },
+  {
+    "user": "Salome Astudillo",
+    "email": "salome@gmail.com",
+    "password": "salomepass",
+    "grado": "Once 2",
+    "role": "usuario"
+  },
+  {
+    "user": "Santiago Rojas",
+    "email": "rojas@gmail.com",
+    "password": "rojaspass",
+    "grado": "Once 2",
+    "role": "usuario"
+  },
+  {
+    "user": "Sofia Paz",
+    "email": "paz@gmail.com",
+    "password": "pazpass",
+    "grado": "Once 2",
+    "role": "usuario"
+  },
+  {
+    "user": "Camilo Echeverry",
+    "email": "echeverry@gmail.com",
+    "password": "echeverrypass",
+    "grado": "Once 2",
+    "role": "usuario"
+  },
+  {
+    "user": "Phillip Fernández",
+    "email": "phillip@gmail.com",
+    "password": "phillippass",
+    "grado": "Once 2",
+    "role": "usuario"
+  },
+  {
+    "user": "prueba",
+    "email": "prueba@gmail.com",
+    "password": "pruebapass",
+    "role": "user",
+    "grado": "Once 2"
+  },
+  {
+    "user": "Juan David Tobon Igua",
+    "email": "juantobon2007@gmail.com",
+    "password": "espososalome",
+    "role": "user",
+    "grado": "Once 1"
+  },
+  {
+    "user": "laura rueda",
+    "email": "laura@gmail.com",
+    "password": "123laurv",
+    "role": "user",
+    "grado": "Once 1"
+  },
+  {
+    "user": "Sara Ortiz",
+    "email": "sara@gmail.com",
+    "password": "sarapass",
+    "role": "user",
+    "grado": "Once 1"
+  },
+  {
+    "user": "Lucy",
+    "email": "Lucy@gmail.com",
+    "password": "lucypass",
+    "role": "admin",
+    "grado": "Décimo 1"
+  },
+  {
+    "user": "mauricio torres",
+    "email": "maurico@gmail.com",
+    "password": "mauriciopass",
+    "role": "user",
+    "grado": "Decimo 2",
+    "horas": 0
+  },
+  {
+    "user": "jhon jimenez",
+    "email": "jhon@gmail.com",
+    "password": "jhonpass",
+    "role": "user",
+    "grado": "Decimo 2",
+    "horas": 0
+  },
+  {
+    "user": "nathaly osorio",
+    "email": "nathaly@gmail com",
+    "password": "nathalypass",
+    "role": "user",
+    "grado": "Decimo 2",
+    "horas": 0
+  },
+  {
+    "user": "isabel posada",
+    "email": "isabel@gmail.com",
+    "password": "isabelpass",
+    "role": "user",
+    "grado": "Decimo 2",
+    "horas": 0
+  }
+]
